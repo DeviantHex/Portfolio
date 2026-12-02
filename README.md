@@ -6,4 +6,3 @@ NetStalker - Vullnerability Scanninng & Exploit Engine
 <img width="1920" height="967" alt="Screenshot 2026-05-26 at 5 23 58 PM" src="https://github.com/user-attachments/assets/4798e081-055e-41a0-9a14-17111311ee32" />
 <img width="1680" height="829" alt="Screenshot 2026-05-26 at 5 25 49 PM" src="https://github.com/user-attachments/assets/857bd959-f18a-45d9-90aa-746a276eaafc" />
 <img width="1675" height="826" alt="Screenshot 2026-05-26 at 5 25 16 PM" src="https://github.com/user-attachments/assets/d5af12c4-b608-40c3-aa6a-38c7b064956b" />
-<img width="1680" height="824" alt="Screenshot 2026-05-10 at 5 40 04 PM" src="https://github.com/user-attachments/assets/a386761c-a455-4c8a-b37e-cf5ba91d3d66" />
